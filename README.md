@@ -41,7 +41,7 @@
 | **Programming** | R · Python · Bash |
 | **Single-cell** | Seurat · Scanpy · SingleR · CellChat · SCENIC · Monocle |
 | **Bulk RNA-seq** | DESeq2 · WGCNA |
-| **Microbiome** | DADA2 · phyloseq · MMUPHin · MaAsLin2 |
+| **Microbiome** | DADA2 · phyloseq · MMUPHin · MaAsLin2 · ANCONBC2 |
 | **Metagenomics** | MetaPhlAn · HUMAnN — bioBakery |
 | **Machine Learning** | Random Forest · XGBoost · SHAP |
 | **Deep Learning** | PyTorch · CNN |
@@ -49,6 +49,7 @@
 | **Statistics** | PERMANOVA · differential abundance · survival analysis |
 | **Workflow / HPC** | Snakemake · SLURM |
 | **Cancer Genomics** | TCGA · GTEx · Xena · MAF |
+| **Pathway Analysis** | Ingenuity Pathway Analysis (IPA) · GSEA |
 | **Visualization** | ggplot2 · ComplexHeatmap · Cytoscape |
 
 ---
