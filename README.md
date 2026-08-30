@@ -27,11 +27,12 @@
 
 ### Current areas
 
-- 🫁 **Respiratory disease and COPD** 
-- 🫧 **Single-cell transcriptomics**  
+- 🫁 **Respiratory disease and COPD**
+- 🦠 **Microbiome and host–microbiome interactions**
+- 🫧 **Single-cell transcriptomics**
 - 🧪 **Multi-omics integration**
 - 🤖 **Interpretable machine learning for biological discovery**
-- 🧫 **Disease and cancer genomics**
+- 🧬 **Disease and cancer genomics**
 ---
 
 ## 💻 Computational Toolkit
