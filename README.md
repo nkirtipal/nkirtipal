@@ -27,12 +27,12 @@
 
 ### Current areas
 
-- 🫁 **Respiratory disease**
 - 🦠 **Microbiome and host–microbiome interactions**
 - 🫧 **Single-cell transcriptomics**
-- 🧪 **Multi-omics integration**
+- 🧪 **Multi-omics integration — transcriptomics, microbiome, and metabolomics**
 - 🤖 **Interpretable machine learning for biological discovery**
 - 🧬 **Disease and cancer genomics**
+
 ---
 
 ## 💻 Computational Toolkit
@@ -42,8 +42,9 @@
 | **Programming** | R · Python · Bash |
 | **Single-cell** | Seurat · Scanpy · SingleR · CellChat · SCENIC · Monocle |
 | **Bulk RNA-seq** | DESeq2 · WGCNA |
-| **Microbiome** | DADA2 · phyloseq · MMUPHin · MaAsLin2 · ANCONBC2 |
+| **Microbiome** | DADA2 · phyloseq · MMUPHin · MaAsLin2 · ANCOM-BC2 |
 | **Metagenomics** | MetaPhlAn · HUMAnN — bioBakery |
+| **Metabolomics** | Reporter metabolites · PIANO · Metabolomics Workbench |
 | **Machine Learning** | Random Forest · XGBoost · SHAP |
 | **Deep Learning** | PyTorch · CNN |
 | **Dimensionality Reduction** | PCA · PCoA · UMAP |
