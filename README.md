@@ -27,7 +27,7 @@
 
 ### Current areas
 
-- 🫁 **Respiratory disease and COPD**
+- 🫁 **Respiratory disease**
 - 🦠 **Microbiome and host–microbiome interactions**
 - 🫧 **Single-cell transcriptomics**
 - 🧪 **Multi-omics integration**
