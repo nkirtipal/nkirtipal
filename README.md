@@ -50,7 +50,7 @@
 | **Dimensionality Reduction** | PCA · PCoA · UMAP |
 | **Statistics** | PERMANOVA · differential abundance · survival analysis |
 | **Genome Sequencing & Variant Analysis** | Illumina WGS · Oxford Nanopore · nf-core/Sarek · nf-core/PacVar |
-| **Workflow / HPC** | Snakemake · SLURM |
+| **Workflow / HPC** | Nextflow . Snakemake · SLURM |
 | **Cancer Genomics** | TCGA · GTEx · Xena · MAF |
 | **Pathway Analysis** | Ingenuity Pathway Analysis (IPA) · GSEA |
 | **Visualization** | ggplot2 · ComplexHeatmap · Cytoscape |
