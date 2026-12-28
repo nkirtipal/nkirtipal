@@ -1,6 +1,13 @@
+```html
 <div align="center">
 
 <img src="assets/Nik.png" width="100%" alt="Nikhil K Kirtipal - Computational Biology">
+
+<br>
+
+<strong>RESEARCH FOCUS</strong><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=59D6BD&background=00000000&width=650&height=35&center=true&vCenter=true&lines=Single-cell+Transcriptomics;Host-Microbiome+Interactions;Multi-Omics+Integration;Interpretable+Machine+Learning;Disease+and+Cancer+Genomics" alt="Research Focus">
 
 <br>
 
@@ -18,6 +25,7 @@
 </a>
 
 </div>
+```
 
 ---
 
