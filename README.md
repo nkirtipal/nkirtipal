@@ -15,11 +15,7 @@
 </a>
 
 </div>
-
 ```
-
----
-
 ## 🔬 Current Research
 
 ### *Taking human disease apart across layers — single cells, microbes, and molecules.*
