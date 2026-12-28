@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:2563EB,100:06B6D4&height=200&section=header&text=Nikhil%20Kirtipal&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%"/>
+</p>
 <div align="center">
 
 <img src="assets/Nik.png" width="100%" alt="Nikhil K Kirtipal - Computational Biology">
