@@ -1,7 +1,9 @@
 <div align="center">
 
 <img src="assets/Nik.png" width="100%" alt="Nikhil K Kirtipal - Computational Biology">
-
+<img src="assets/nikhil_kirtipal_research_focus_banner_clean.gif"
+     width="100%"
+     alt="Nikhil Kirtipal - Computational Biology">
 <br>
 
 <a href="https://scholar.google.com/citations?user=m86BQsIAAAAJ&hl=en">
