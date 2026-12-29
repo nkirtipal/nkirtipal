@@ -94,7 +94,7 @@ Biological Question
           ▼
       Insight
 
-          ---
+---
 
 ## 🧬 Background
 
