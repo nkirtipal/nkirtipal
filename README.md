@@ -54,8 +54,6 @@
 
 ## 🧪 Computational Biology Workflow
 
-
-
 <div align="center">
 <table>
 <tr><td align="left">
@@ -95,7 +93,6 @@ Biological Question
           │
           ▼
       Insight
-
 ---
 ## 🧬 Background
 
