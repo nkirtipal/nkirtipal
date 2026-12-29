@@ -69,8 +69,8 @@ Biological Question
  │                     │
  │ RNA-seq             │
  │ scRNA-seq           │
- │ Microbiome          │
  │ Metagenomics        │
+ │ Metabolomics        │
  └─────────────────────┘
           │
           ▼
