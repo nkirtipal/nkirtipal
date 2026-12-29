@@ -84,7 +84,7 @@ Biological Question
  │ Computational       │
  │ Modeling            │
  │                     │
- │ ML · Network        │
+ │ ML/AI · Network     │
  │ Regulatory Biology  │
  └─────────────────────┘
           │
