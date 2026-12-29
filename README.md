@@ -92,8 +92,8 @@ Biological Question
  Biological Interpretation
           │
           ▼
-      Insight
-```
+         Insight
+</pre>
 
 ---
 
